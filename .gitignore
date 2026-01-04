@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+env/
+venv/
+ENV/
+build/
+
+# Playwright
+.playwright/
+
+# Output files
+filings.json
+scraper.log
+
+
+
