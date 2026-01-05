@@ -1,6 +1,6 @@
 # Customization Guide
 
-This guide will help you customize the scraper once you do.
+This guide will help you customize the scraper.
 
 ## Quick Start
 
